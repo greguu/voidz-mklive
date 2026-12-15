@@ -77,7 +77,7 @@ usage() {
 # ########################################
 
 # Set defaults
-SYSPKG="base-container-full"
+SYSPKG="base-system-busybox-zaurus"
 COMPRESSOR="xz"
 FILENAME_SUFFIX="tar.xz"
 
